@@ -231,7 +231,7 @@
 
 数据和截图的脱敏方法；各CSV之间怎样保持ID及字段对应关系：
 
-答：脱敏方法——公开CSV中把发件人替换为"发件人N"、邮箱替换为"邮箱N"，正文只保留"（N字）"长度，不保留原文；收件人自己的邮箱地址不写入任何公开文件。三个CSV通过"邮件ID"（`data-mailid`）字段保持对应关系：`mail_pages_public.csv` 和 `mail_details_public.csv` 都含邮件ID，按 ID 即可对应到同一封邮件；`mail_basic_public.csv` 因是第二阶段早期采集（无ID），但行序与采集顺序一致，可与 pages/details 按行序对应。
+答：脱敏方法——公开CSV中把发件人替换为"发件人N"、邮箱替换为"邮箱N"；正文保留原文便于核对，但正文里出现的收件人本人邮箱统一替换为 `****@qq.com`，不把本人邮箱写入任何公开文件。三个CSV通过"邮件ID"（`data-mailid`）字段保持对应关系：`mail_pages_public.csv` 和 `mail_details_public.csv` 都含邮件ID，按 ID 即可对应到同一封邮件；`mail_basic_public.csv` 因是第二阶段早期采集（无ID），但行序与采集顺序一致，可与 pages/details 按行序对应。
 
 如使用AI，简述它帮助了什么，以及自己编写、修改、运行和核对了什么：
 
